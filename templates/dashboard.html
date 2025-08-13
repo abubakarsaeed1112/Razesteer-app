@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}RazeSteer — Dashboard{% endblock %}
+{% block content %}
+<div class="hero">
+  <div style="flex:1; padding-right:12px;">
+    <h1 class="title">Empowering Your Cloud Journey</h1>
+    <p class="lead">High-performance cloud services, managed infrastructure and smart automation — optimized for scale and reliability.</p>
+    <a class="btn btn-cta" href="{{ url_for('view_products') }}">View Products</a>
+    <div class="row-cards">
+      <div class="card-3d">
+        <h5>InventoryApp</h5>
+        <div class="stat">Cloud Service</div>
+        <div class="text-muted-light">Product by RazeSteer</div>
+      </div>
+      <div class="card-3d">
+        <h5>Uptime</h5>
+        <div class="stat">99.99%</div>
+        <div class="text-muted-light">Reliable SLA</div>
+      </div>
+      <div class="card-3d">
+        <h5>Support</h5>
+        <div class="stat">24/7</div>
+        <div class="text-muted-light">Enterprise support</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="illustration">
+    <div class="cloud-blob" title="RazeSteer cloud"></div>
+  </div>
+</div>
+{% endblock %}
